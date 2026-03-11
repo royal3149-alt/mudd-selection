@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market America | 美國原裝直郵・MUDD 皓程 專業保養專場</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #F8FAFC; color: #0F172A; -webkit-font-smoothing: antialiased; }
+        .product-img-container { overflow: hidden; background-color: #FFFFFF; border: 1px solid #E2E8F0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); transition: all 0.3s ease; }
+        .group:hover .product-img-container { border-color: #1E3A8A; box-shadow: 0 10px 15px -3px rgba(30, 58, 138, 0.1); }
+        .product-img { transition: transform 0.5s ease; }
+        .group:hover .product-img { transform: scale(1.03); }
+        .highlight-gold { background: linear-gradient(180deg, transparent 60%, #FDE68A 40%); }
+        /* 自定義按鈕陰影 */
+        .btn-blue-shadow { box-shadow: 0 4px 14px 0 rgba(30, 58, 138, 0.39); }
+        .btn-blue-shadow:hover { box-shadow: 0 6px 20px rgba(30, 58, 138, 0.23); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-[10px] md:text-sm tracking-wider text-center py-3 px-4 font-medium shadow-md">
+        Global.shop.com/MUDDD713 | 美國原裝直送・享受零時差的高效保養
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-blue-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-black text-blue-900 tracking-tight italic">Market<span class="text-blue-500 font-bold ml-1.5">America</span></div>
+            <a href="#products" class="text-sm md:text-base font-bold text-blue-900 bg-blue-50 px-4 py-2 rounded-full hover:bg-blue-100 transition-colors">立即選購</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 py-12 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+        <div class="text-left">
+            <div class="inline-block bg-amber-100 text-amber-950 font-bold px-4 py-1.5 rounded-full text-sm mb-6 tracking-widest border border-amber-200">
+                SPRING RENEWAL 春季保養專場
+            </div>
+            <h1 class="text-4xl md:text-5xl font-black leading-tight mb-6 text-slate-900">
+                給自己與家人<br>最純粹的健康禮物
+            </h1>
+            <p class="text-slate-700 text-lg md:text-xl mb-8 font-medium leading-relaxed">
+                不管是長期外食的營養失衡，還是歲月帶來的代謝變慢。我們精選美國版高濃度配方，幫您找回最佳狀態。
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 text-base font-bold text-blue-800 bg-blue-50 p-4 rounded-lg">
+                <span class="flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5 text-blue-600"></i> 95% 吸收率</span>
+                <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5 text-blue-600"></i> 臨床感官劑量</span>
+                <span class="flex items-center gap-2"><i data-lucide="award" class="w-5 h-5 text-blue-600"></i> cGMP 美國原裝</span>
+            </div>
+        </div>
+        <div class="relative h-[300px] md:h-[400px] bg-blue-900 rounded-3xl overflow-hidden flex items-center justify-center shadow-2xl">
+            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+            <div class="relative z-10 text-center px-6 text-white w-full">
+                <i data-lucide="microscope" class="w-16 h-16 mx-auto mb-4 text-amber-300"></i>
+                <h3 class="text-2xl md:text-3xl font-black tracking-widest mb-4 italic uppercase">獨家專利技術</h3>
+                <p class="text-base md:text-lg text-blue-100 font-medium leading-relaxed max-w-xl mx-auto">
+                    美國版的高濃度配方，<br>為您的健康開闢更高效的捷徑。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section id="products" class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end mb-10 border-b-2 border-blue-900 pb-4 gap-4 text-left">
+            <h2 class="text-3xl md:text-4xl font-black text-slate-900 italic">美規直郵精選</h2>
+            <p class="text-lg font-bold text-blue-800 bg-blue-50 px-4 py-1 rounded-md">含稅免運 | 美國直送</p>
+        </div>
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12"></div>
+    </section>
+
+    <!-- Why Global Section -->
+    <section class="bg-blue-50 py-16 text-left">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-blue-100">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-blue-600 p-3 rounded-2xl shadow-lg"><i data-lucide="help-circle" class="w-8 h-8 text-white"></i></div>
+                    <h2 class="text-2xl md:text-3xl font-black text-slate-900">為什麼 Global 站比較划算？</h2>
+                </div>
+                <div class="space-y-8 text-slate-700 text-lg leading-relaxed font-medium">
+                    <div class="p-4 bg-slate-50 rounded-2xl border-l-8 border-blue-600">
+                        <span class="text-blue-700 font-black italic">1. 突破劑量上限 (Therapeutic Dose)：</span><br>
+                        美規產品不受本地低劑量限制。例如美版 B12 高達 40 倍強化、D3 強化 8 倍，提供真正具備臨床意義的支持，而非「有吃就好」。
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-2xl border-l-8 border-blue-600">
+                        <span class="text-blue-700 font-black italic">2. 財務上的聰明決策：</span><br>
+                        直接連結美國 Global 站點，提供大容量、高濃度的「家庭號」包裝。省去小瓶裝重複的包裝與推廣成本，直接回饋給聰明的消費者。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order -->
+    <section class="bg-slate-900 text-white py-20 border-t-8 border-amber-400">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-black mb-4 tracking-widest italic uppercase">How to Order</h2>
+                <div class="h-1 w-20 bg-amber-400 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700 text-center hover:bg-slate-800 transition-colors group">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg group-hover:scale-110 transition-transform">
+                        <i data-lucide="shopping-cart" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-amber-300 font-black uppercase tracking-wider">Step 01. 加入清單</h4>
+                    <p class="text-slate-300 font-medium leading-relaxed">在下方挑選您需要的商品並點擊「加入詢問清單」。</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700 text-center hover:bg-slate-800 transition-colors group">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg group-hover:scale-110 transition-transform">
+                        <i data-lucide="user-cog" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-amber-300 font-black uppercase tracking-wider">Step 02. 專業諮詢</h4>
+                    <p class="text-slate-300 font-medium leading-relaxed">一鍵發送 LINE，由 MUDD 皓程 為您確認美國庫存與最終報價。</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700 text-center hover:bg-slate-800 transition-colors group">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg group-hover:scale-110 transition-transform">
+                        <i data-lucide="package-check" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-amber-300 font-black uppercase tracking-wider">Step 03. 安心直郵</h4>
+                    <p class="text-slate-300 font-medium leading-relaxed">確認訂單後從美國寄出，含稅免運，約 10-14 天送達。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultant Info: MUDD 版 -->
+    <section class="bg-white py-16 border-t border-blue-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="w-28 h-28 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-6 shadow-2xl overflow-hidden ring-4 ring-blue-50">
+                <img src="https://i.postimg.cc/c4ycym4d/IMG-5840.jpg" alt="購物顧問 MUDD 皓程" class="w-full h-full object-cover">
+            </div>
+            <h3 class="text-2xl font-black text-slate-900 mb-10 italic">購物顧問: MUDD 皓程</h3>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="https://line.me/ti/p/~hawkson71112" target="_blank" class="flex items-center gap-3 bg-[#06C755] text-white px-8 py-3.5 rounded-2xl text-base font-black shadow-lg hover:translate-y-[-4px] transition-all">
+                    <i data-lucide="message-circle" class="w-6 h-6 text-white"></i> LINE: hawkson71112
+                </a>
+                <a href="https://www.instagram.com/muddd2002" target="_blank" class="flex items-center gap-3 bg-gradient-to-tr from-[#f09433] via-[#e6683c] to-[#bc1888] text-white px-8 py-3.5 rounded-2xl text-base font-black shadow-lg hover:translate-y-[-4px] transition-all">
+                    <i data-lucide="instagram" class="w-6 h-6"></i> IG: muddd2002
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-center py-12 pb-44 text-sm text-slate-500 font-bold tracking-widest uppercase">
+        <p>© 2026 Market America Professional Team | MUDD 皓程 Choice</p>
+    </footer>
+
+    <!-- Floating Cart -->
+    <div id="floating-cart" class="fixed bottom-0 left-0 w-full bg-blue-900 text-white shadow-2xl transform translate-y-full transition-transform duration-300 z-50 border-t-4 border-amber-400">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-4">
+                <div class="bg-amber-400 p-3 rounded-2xl shadow-inner"><i data-lucide="shopping-bag" class="w-7 h-7 text-blue-900"></i></div>
+                <div class="text-left">
+                    <p class="text-xs text-blue-200 font-bold uppercase tracking-widest">Cart Summary</p>
+                    <p class="text-xl font-black tracking-wider">NT$<span id="cart-total" class="text-amber-300">0</span> <span class="text-xs font-normal opacity-70 ml-1">(含稅免運)</span></p>
+                </div>
+            </div>
+            <button id="main-btn" onclick="sendToLine()" class="w-full sm:w-auto bg-amber-400 text-blue-950 px-10 py-4 rounded-2xl text-lg font-black flex items-center justify-center gap-3 hover:bg-amber-300 active:scale-95 transition-all shadow-xl">
+                <i data-lucide="send" class="w-6 h-6"></i>一鍵發送 LINE 諮詢
+            </button>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        const products = [
+            { tag: "🏆 熱銷NO.1 / 血管清潔工", name: "易善™ 魚油 (含維生素E)", enName: "Heart Health™ Essential Omega III", desc: "長期外食、大魚大肉，擔心膽固醇與循環？美國版 3倍 EPA/DHA 濃度，一顆抵市售多顆。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/4916134__1201x1201__.jpg", price: 2465 },
+            { tag: "✨ 喝的化妝品", name: "愛尚它® OPC-3 配方", enName: "Isotonix OPC-3® (90份大瓶裝)", desc: "氣色暗沉、容易過敏、久坐循環差？專利碧容健，抗氧化力是維C的20倍，讓你素顏也發光。", img: "https://img.shop.com/Image/240000/246200/246292/skualt/43036.jpg?plain&size=2000x2000", price: 2650 },
+            { tag: "⚡ 細胞發電機", name: "愛尚它® 複方維生素B", enName: "Isotonix Activated B-Complex", desc: "容易疲勞、睡不飽、情緒緊繃？活性B群吸收率高，提升基礎代謝，不再靠咖啡續命。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/6144824__3601x3601__.jpg", price: 1900 },
+            { tag: "🔥 代謝點火器", name: "GoTrim® 熱鉻配方 (V6)", enName: "GoTrim® Thermochrome V6", desc: "遇到停滯期？覺得呼吸也會胖？美國熱銷 V6 配方，幫助產熱效應，冬天不動也能燃燒。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/109082__3000x3000__.jpg", price: 1800 },
+            { tag: "❤️ 心臟發動機", name: "輔酵素 Q10 膠囊", enName: "Heart Health™ Advanced Co-Q10", desc: "35歲後 Q10 驟降，感到力不從心？維持心臟活力首選，CP值超高，濃度與吸收率完勝市售品。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/4283502__2000x2000__.jpg", price: 1970 },
+            { tag: "🛡️ 啟動免疫防禦 / 陽光維生素", name: "維生素 D (含K2)", enName: "Isotonix® Vitamin D with K2", desc: "辦公室久坐不曬太陽？啟動免疫細胞『開關』防護必備！添加 K2 幫助鈣質真正「入骨」，強化整體守護力。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/2178807__2000x2000__.jpg", price: 2990 },
+            { tag: "📱 3C 藍光盾牌", name: "視力健康配方", enName: "Isotonix® Vision Formula", desc: "手機滑不停、眼睛乾澀、對焦模糊？含葉黃素、玉米黃素與山桑子，等滲透劑型吸收快，清晰更有感。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/98111__800x800__.jpg", price: 1400 },
+            { tag: "🌿 腸胃滅火器", name: "蘆薈錠", enName: "NutriClean Aleo", desc: "聚餐大吃大喝、排便不順好困擾？高純度蘆薈，舒緩消化道，攜帶方便隨時救援。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/49919__800x800__.jpg", price: 700 },
+            { tag: "🏃‍♂️ 靈活關鍵 / 關節守護", name: "Glucosatrin 固骨靈骨骼與關節配方", enName: "Glucosatrin Bone and Joint Formula", desc: "走路卡卡、上下樓梯感到吃力？它不只幫關節上潤滑油，更自帶草本舒緩與骨骼強化。宛如『修復、舒緩、強骨』三效合一的關節保養廠，讓你找回極致靈活度。", img: "https://i.postimg.cc/cJyPfjDy/IMG-5776.jpg", price: 1900 },
+            { tag: "🌙 男性夜間守護", name: "MPC® 攝護腺配方", enName: "MPC® Maximum Prostate", desc: "東方漢方精華 ✕ 西方高劑量鋸棕櫚強效配方。專為有明確需求的熟齡男性設計，強效調理夜間困擾，讓您安穩一覺到天明。", img: "https://i.postimg.cc/QxBKyqS8/IMG-5837.jpg", price: 1050 },
+            { tag: "🐕 毛孩關節守護", name: "寵物健康 OPC 配方", enName: "PetHealth™ OPC Formula", desc: "毛小孩年紀大了，跑跳開始吃力？添加葡萄糖胺與強效抗氧化劑，美味牛肉口味讓牠搶著吃。", img: "https://img.shop.com/Image/240000/249700/249727/skualt/3490221__3601x3601__.jpg", price: 915 }
+        ];
+
+        let selectedItems = new Set();
+        const grid = document.getElementById('product-grid');
+
+        products.forEach((p, i) => {
+            const card = document.createElement('div');
+            card.className = "group flex flex-col bg-white rounded-3xl p-6 border border-slate-100 shadow-sm hover:shadow-2xl transition-all duration-300";
+            card.innerHTML = `
+                <div class="product-img-container rounded-2xl mb-6 relative w-full pt-[100%] bg-white">
+                    <img src="${p.img}" class="product-img absolute inset-0 w-full h-full object-contain p-6 mix-blend-multiply" onerror="this.src='https://via.placeholder.com/300?text=Product+Image'">
+                </div>
+                <div class="flex-grow flex flex-col text-left">
+                    <p class="text-[10px] font-black text-blue-700 mb-2 uppercase tracking-widest bg-blue-50 inline-block px-2 py-1 rounded w-fit">${p.tag}</p>
+                    <h3 class="text-xl font-black text-slate-900 leading-snug mb-1">${p.name}</h3>
+                    <p class="text-[10px] text-slate-400 font-bold mb-4 uppercase tracking-tighter">${p.enName}</p>
+                    <p class="text-sm text-slate-600 mb-8 font-medium leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-100 min-h-[90px]">${p.desc}</p>
+                    <div class="mt-auto pt-4 border-t-2 border-slate-50 flex items-end justify-between mb-6">
+                        <div class="flex flex-col text-left">
+                            <span class="text-[10px] text-slate-400 font-bold mb-1 tracking-widest flex items-center gap-1 uppercase">Official Price <span class="bg-amber-100 text-amber-800 text-[9px] px-1.5 py-0.5 rounded">含稅免運</span></span>
+                            <div class="text-2xl font-black text-slate-900">NT$${p.price.toLocaleString()}</div>
+                        </div>
+                    </div>
+                    <button id="btn-${i}" onclick="toggleItem(${i})" class="w-full py-4 rounded-2xl text-base font-black border-2 transition-all flex items-center justify-center gap-2 bg-blue-900 text-white border-blue-900 btn-blue-shadow hover:bg-blue-800 active:scale-95">
+                        <i data-lucide="plus" class="w-5 h-5"></i>加入詢問清單
+                    </button>
+                </div>`;
+            grid.appendChild(card);
+        });
+
+        function toggleItem(i) {
+            const btn = document.getElementById(`btn-${i}`);
+            if (selectedItems.has(i)) {
+                selectedItems.delete(i);
+                btn.className = "w-full py-4 rounded-2xl text-base font-black border-2 transition-all flex items-center justify-center gap-2 bg-blue-900 text-white border-blue-900 btn-blue-shadow hover:bg-blue-800 active:scale-95";
+                btn.innerHTML = `<i data-lucide="plus" class="w-5 h-5"></i>加入詢問清單`;
+            } else {
+                selectedItems.add(i);
+                btn.className = "w-full py-4 rounded-2xl text-base font-black border-2 transition-all flex items-center justify-center gap-2 bg-green-600 text-white border-green-600 shadow-lg active:scale-95";
+                btn.innerHTML = `<i data-lucide="check" class="w-5 h-5"></i>已加入清單`;
+            }
+            lucide.createIcons();
+            updateCart();
+        }
+
+        function updateCart() {
+            let total = 0;
+            selectedItems.forEach(i => total += products[i].price);
+            document.getElementById('cart-total').innerText = total.toLocaleString();
+            document.getElementById('floating-cart').classList.toggle('translate-y-full', selectedItems.size === 0);
+        }
+
+        function sendToLine() {
+            if (selectedItems.size === 0) return;
+            let msg = `你好，我想諮詢 Market America 以下美規產品：\n\n`;
+            let total = 0;
+            selectedItems.forEach(i => {
+                msg += `▪️ 【${products[i].name}】 NT$${products[i].price.toLocaleString()}\n`;
+                total += products[i].price;
+            });
+            msg += `\n-----------------\n預計總計：NT$${total.toLocaleString()}\n(含稅免運 / 美國直送)\n\n(內容已自動為您複製。若跳轉後沒看到文字，請直接在對話框「貼上」發送喔！)`;
+            
+            const ta = document.createElement("textarea");
+            ta.value = msg; ta.style.position = "fixed"; ta.style.opacity = "0";
+            document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+            
+            const b = document.getElementById('main-btn');
+            b.className = "w-full sm:w-auto bg-green-500 text-white px-10 py-4 rounded-2xl text-lg font-black flex items-center justify-center gap-3 shadow-2xl";
+            b.innerHTML = `<i data-lucide="check-circle-2" class="w-6 h-6"></i>清單已複製！跳轉中...`;
+            lucide.createIcons();
+
+            const encodedMsg = encodeURIComponent(msg);
+            setTimeout(() => {
+                window.location.href = `https://line.me/R/msg/text/?${encodedMsg}`;
+            }, 500);
+            
+            setTimeout(() => {
+                b.className = "w-full sm:w-auto bg-amber-400 text-blue-950 px-10 py-4 rounded-2xl text-lg font-black flex items-center justify-center gap-3 shadow-xl";
+                b.innerHTML = `<i data-lucide="send" class="w-6 h-6"></i>一鍵發送 LINE 諮詢`;
+                lucide.createIcons();
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
